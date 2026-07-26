@@ -14,7 +14,7 @@
 - Solving Data Structures & Algorithms in C++
 - Building Full Stack MERN Applications
 - Learning Backend System Design
-- Contributing to Open Source (ECSOC)
+- Learning Computer Science Fundamentals
 - Preparing for SDE Internship Interviews
 
 ### 🛠️ Tech Stack
@@ -30,7 +30,7 @@
 
   Tech:
 
-  JavaScript • HTML • CSS • Gemini API • MongoDB 
+  JavaScript • HTML • CSS • Gemini API • MongoDB • Rest API
 
   Features
 
