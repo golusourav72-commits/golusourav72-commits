@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Sourav 👋</h1>
+<h1 align="center">Hi, I'm Sourav 👋
+  
+2nd year CS student | building in public
+
+"Still early in the journey — but showing up every day."</h1>
 
 <p align="center">
 
