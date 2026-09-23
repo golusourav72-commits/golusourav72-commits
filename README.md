@@ -1,13 +1,14 @@
-<h1 align="center">Hi, I'm Sourav 👋
+<h1 align="center">Hi, I'm Sourav <h1/>
   
-2nd year CS student | building in public
+<h2> 2nd year CS student | building in public
 
-"Still early in the journey — but showing up every day."</h1>
+"Still early in the journey — but showing up every day."</h2>
 
 <p align="center">
 
 💻 Aspiring Software Engineer
 🎓 B.Tech CSE @ HPTU Hamirpur
+AWS SBGL
 🚀 Passionate about Full Stack Development & Problem Solving
 </p>
 
@@ -34,7 +35,7 @@
 
   Tech:
 
-  JavaScript • HTML • CSS • Gemini API • MongoDB • Rest API
+  JavaScript • NodeJS • Gemini API • MongoDB • Rest API • Express • Authentication
 
   Features
 
@@ -45,6 +46,7 @@
   ✔ Resume-friendly feedback
 
   ✔ Clean UI
+  
 - **[Personal Portfolio Website](https://github.com/golusourav72-commits/Personal-Portfolio-Website)** — Responsive portfolio site built from scratch with vanilla HTML/CSS/JS, featuring scroll animations and a typewriter hero section
 
    Tech:
