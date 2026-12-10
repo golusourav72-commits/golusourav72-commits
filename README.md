@@ -1,3 +1,14 @@
+
+
+<p align="center">
+  <img src="banner.svg" alt="Sourav: from noise to signal" width="100%">
+</p>
+
+
+
+
+
+
 <h1 align="center">Hi, I'm Sourav <h1/>
   
 <h2> 2nd year CS student | building in public
