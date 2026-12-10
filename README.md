@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="banner.svg" alt="Sourav: from noise to signal" width="100%">
+  <img src="Signal Report_ Noise to Clarity.png" alt="Sourav: from noise to signal" width="100%">
 </p>
 
 <p align="center">
