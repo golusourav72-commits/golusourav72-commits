@@ -27,7 +27,7 @@
 
 ## About
 
-I'm a second-year Computer Science Engineering student at **Himachal Pradesh Technical University (HPTU), Hamirpur** (2025–2029), focused on **backend engineering and full-stack development**.
+I'm a second-year Computer Science Engineering student at **Himachal Pradesh Technical University (HPTU), Hamirpur** (2025–2029), focused on **backend engineering and full-stack web development**.
 
 I enjoy turning ideas into useful software, learning from production issues, and improving how applications are designed and built.
 
@@ -110,11 +110,9 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 
 ## Leadership & community
 
-- **Founder — CoreDevs India:** Building a multi-college developer community.
 - **AWS Student Builder Group Leader — HPTU:** Building a student community around cloud, AI and technology.
 - **GeeksforGeeks Campus Mantri — HPTU:** Supporting coding culture and technical learning on campus.
-- **Techfest IIT Bombay Campus Ambassador (Publicity).**
-- **ECSoC 2026:** Contributor.
+- **Elite Coders Winter Of Code 2027:** Contributor.
 
 ---
 
