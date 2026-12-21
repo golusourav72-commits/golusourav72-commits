@@ -8,7 +8,7 @@
   <p>
     <a href="https://linkedin-profile-analysis-mpnp.onrender.com"><strong>Explore Signal Check</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://golusourav72-commits.github.io/Personal-Portfolio-Website">Portfolio</a>
+    <a href="https://sourav-portfolio-ruddy-nine.vercel.app">Portfolio</a>
     &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/souravhptu">LinkedIn</a>
     &nbsp;·&nbsp;
