@@ -20,7 +20,10 @@
     <img src="https://img.shields.io/badge/University-HPTU-334155?style=flat-square" alt="HPTU" />
     <img src="https://img.shields.io/badge/Open%20to-SDE%20Internships-16A34A?style=flat-square" alt="Open to SDE internships" />
   </p>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/golusourav72-commits/golusourav72-commits/output/snake-dark.svg">
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/golusourav72-commits/golusourav72-commits/output/snake.svg" width="100%">
+</picture>
 </div>
 
 ---
