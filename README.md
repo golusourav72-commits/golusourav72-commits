@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="Signal Report_ Noise to Clarity.png" alt="Sourav — Backend Developer | Building practical software" width="100%" />
+  <img src="Main@2x.png" alt="Sourav — Backend Developer | Building practical software" width="100%" />
 
   <h1>Hi, I'm Sourav 👋</h1>
   <h3>Backend Developer · B.Tech CSE @ HPTU</h3>
