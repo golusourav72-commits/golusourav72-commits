@@ -89,7 +89,7 @@ Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, the
 ### 🌐 Personal Portfolio
 A responsive personal portfolio built with HTML, CSS and JavaScript.
 
-- [Live portfolio](https://golusourav72-commits.github.io/Personal-Portfolio-Website)
+- [Live portfolio](https://sourav-portfolio-ruddy-nine.vercel.app/)
 - [Source code](https://github.com/golusourav72-commits/Personal-Portfolio-Website)
 
 ### 🛡️ UPI Fraud Prevention — SIH internal-round concept
@@ -139,7 +139,7 @@ I'm interested in building useful products, learning from other developers, and 
   &nbsp;·&nbsp;
   <a href="https://github.com/golusourav72-commits">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://golusourav72-commits.github.io/Personal-Portfolio-Website">Portfolio</a>
+  <a href="https://sourav-portfolio-ruddy-nine.vercel.app"/>Portfolio</a>
 </p>
 
 <div align="center">
