@@ -127,7 +127,13 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 - Open-source collaboration
 
 ---
+## GitHub Stats
 
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=golusourav72-commits&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=golusourav72-commits&layout=compact&langs_count=8&title_color=7957d5)
+
+![Visitors](https://komarev.com/ghpvc/?username=golusourav72-commits&label=visitors&color=blue)
 ## Connect
 
 I'm interested in building useful products, learning from other developers, and collaborating on meaningful engineering projects.
