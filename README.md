@@ -49,6 +49,10 @@ I enjoy turning ideas into useful software, learning from production issues, and
 
 Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, then combines the results into a Career Profile Score with actionable feedback.
 
+![Tests](https://github.com/golusourav72-commits/Signal-Check/actions/workflows/test.yml/badge.svg)
+
+![Signal Check home page](https://raw.githubusercontent.com/golusourav72-commits/Signal-Check/main/docs/home.png)
+
 <p align="center">
   <a href="https://linkedin-profile-analysis-mpnp.onrender.com">
     <strong>🚀 Open live application</strong>
@@ -66,6 +70,11 @@ Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, the
 | Job description matcher | Helps compare a profile against a target role |
 | AI-powered feedback | Uses Gemini API to generate improvement suggestions |
 | PDF report | Provides a downloadable analysis report |
+| Verified reviews | Confirms reviewers with a one-time code sent to Gmail |
+| Feedback box | Lets users report bugs and suggest improvements |
+| Usage tracking | Counts visits and scans, with Google Analytics for traffic |
+
+**Quality:** automated tests run on every push with GitHub Actions.
 
 **Tech:** JavaScript · Node.js · Express.js · MongoDB · Gemini API
 
@@ -77,10 +86,6 @@ Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, the
 | Reviews API exposed full email addresses | Masked email addresses on the server |
 | Gemini model versions changed | Moved the model name into an environment variable |
 | Rate limiting behaved incorrectly behind a proxy | Configured Express `trust proxy` appropriately |
-
-> Replace the image path below with a real screenshot from the live application when you add one to this repository.
->
-> `![Signal Check dashboard](images/signal-check-dashboard.png)`
 
 ---
 
@@ -107,14 +112,14 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 | Backend | Node.js, Express.js, REST APIs |
 | Frontend | React.js, HTML, CSS |
 | Database | MongoDB |
-| Tools | Git, GitHub |
+| Tools | Git, GitHub, GitHub Actions, Render, MongoDB Atlas |
 
 ---
 
 ## Leadership & community
 
-- **AWS Student Builder Group Leader — HPTU:** Building a student community around cloud, AI and technology.
-- **GeeksforGeeks Campus Mantri — HPTU:** Supporting coding culture and technical learning on campus.
+- **AWS Student Builder Group Leader — HPTU:** Selected to lead a student community around cloud, AI and technology.
+- **GeeksforGeeks Campus Mantri — HPTU:** Supporting technical learning on campus, with 40+ students signed up through my referral link.
 - **Elite Coders Winter Of Code 2027:** Contributor.
 
 ---
@@ -127,6 +132,7 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 - Open-source collaboration
 
 ---
+
 ## GitHub Stats
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=golusourav72-commits&show_icons=true&theme=github_dark)
@@ -134,6 +140,9 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=golusourav72-commits&layout=compact&langs_count=8&title_color=7957d5)
 
 ![Visitors](https://komarev.com/ghpvc/?username=golusourav72-commits&label=visitors&color=blue)
+
+---
+
 ## Connect
 
 I'm interested in building useful products, learning from other developers, and collaborating on meaningful engineering projects.
@@ -145,7 +154,7 @@ I'm interested in building useful products, learning from other developers, and 
   &nbsp;·&nbsp;
   <a href="https://github.com/golusourav72-commits">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://sourav-portfolio-ruddy-nine.vercel.app"/>Portfolio</a>
+  <a href="https://sourav-portfolio-ruddy-nine.vercel.app">Portfolio</a>
 </p>
 
 <div align="center">
