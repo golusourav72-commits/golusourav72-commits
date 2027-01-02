@@ -67,14 +67,16 @@ Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, the
 |---|---|
 | Career Profile Score | Combines LinkedIn (40%), Resume (40%) and GitHub (20%) analysis |
 | ATS keyword matching | Highlights keyword alignment |
-| Job description matcher | Helps compare a profile against a target role |
+| Job description matcher | Compares a profile with a specific job posting |
 | AI-powered feedback | Uses Gemini API to generate improvement suggestions |
 | PDF report | Provides a downloadable analysis report |
 | Verified reviews | Confirms reviewers with a one-time code sent to Gmail |
 | Feedback box | Lets users report bugs and suggest improvements |
 | Usage tracking | Counts visits and scans, with Google Analytics for traffic |
 
-**Quality:** automated tests run on every push with GitHub Actions.
+**Quality:** unit, API and browser tests plus linting, run with GitHub Actions.
+
+**Security:** server-side input checks, rate limits and verified reviews.
 
 **Tech:** JavaScript · Node.js · Express.js · MongoDB · Gemini API
 
@@ -89,10 +91,21 @@ Signal Check analyzes a user's LinkedIn profile, resume and GitHub presence, the
 
 ---
 
+## Currently building
+
+### 📚 Semester Hacks
+An exam-preparation platform for HPTU students, starting with Design and Analysis of Algorithms. In progress.
+
+**Building with:** Node.js · Express.js · PostgreSQL · Next.js · TypeScript · Tailwind CSS · Docker
+
+- [Source code](https://github.com/golusourav72-commits/semester-hacks)
+
+---
+
 ## Other work
 
 ### 🌐 Personal Portfolio
-A responsive personal portfolio built with HTML, CSS and JavaScript.
+A black-and-white developer portfolio built with Next.js and Framer Motion.
 
 - [Live portfolio](https://sourav-portfolio-ruddy-nine.vercel.app/)
 - [Source code](https://github.com/golusourav72-commits/Personal-Portfolio-Website)
@@ -112,6 +125,7 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 | Backend | Node.js, Express.js, REST APIs |
 | Frontend | React.js, HTML, CSS |
 | Database | MongoDB |
+| Testing and quality | Node test runner, Playwright, ESLint |
 | Tools | Git, GitHub, GitHub Actions, Render, MongoDB Atlas |
 
 ---
@@ -130,16 +144,6 @@ Designed an architecture concept for a UPI fraud-prevention solution for an inte
 - Backend engineering and API design
 - System design fundamentals
 - Open-source collaboration
-
----
-
-## GitHub Stats
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=golusourav72-commits&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=golusourav72-commits&layout=compact&langs_count=8&title_color=7957d5)
-
-![Visitors](https://komarev.com/ghpvc/?username=golusourav72-commits&label=visitors&color=blue)
 
 ---
 
