@@ -110,12 +110,6 @@ A black-and-white developer portfolio built with Next.js and Framer Motion.
 - [Live portfolio](https://sourav-portfolio-ruddy-nine.vercel.app/)
 - [Source code](https://github.com/golusourav72-commits/Personal-Portfolio-Website)
 
-### 🛡️ UPI Fraud Prevention — SIH internal-round concept
-Designed an architecture concept for a UPI fraud-prevention solution for an internal Smart India Hackathon round.
-
-**Proposed stack:** FastAPI · PyTorch Geometric · Kafka · Redis · Neo4j
-
----
 
 ## Technical toolkit
 
